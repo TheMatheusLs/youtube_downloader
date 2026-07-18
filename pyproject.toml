@@ -1,0 +1,36 @@
+[tool.poetry]
+name = "youtube-downloader"
+version = "0.3.0"
+description = "YouTube downloader using yt-dlp"
+authors = ["Matheus Lôbo <matheusls@live.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "youtube_downloader", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+yt-dlp = "^2026.6.9"
+tqdm = "^4.69.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.0"
+ruff = "^0.12.0"
+mypy = "^1.17.0"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[[tool.mypy.overrides]]
+module = ["yt_dlp.*", "tqdm.*"]
+ignore_missing_imports = true
+
+[tool.poetry.scripts]
+youtube-downloader = "youtube_downloader.main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,43 @@
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Caches de ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Saída dos downloads
+downloads/
+*.mp4
+*.mp3
+*.m4a
+*.webm
+*.part
+*.ytdl
+*.info.json
+*.txt
+
+# Segredos e sessão
+.env
+cookies.txt
+
+# Editor
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
